@@ -1,5 +1,7 @@
 # Mood Movie Recs
 
+![Mood-Movie-Recs-AI project poster](docs/artwork/project-poster.png)
+
 > **Created:** (2025-02-28)  
 > **Latest update:** (2026-07-22) — OpenCV face mood · Netflix horizontal rows · match stack · backend port 8012
 
